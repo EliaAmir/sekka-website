@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "GW6S8QZKD7.com.sekka.transport"
+        ],
+        "components": [
+          {
+            "/": "/go",
+            "comment": "A trip link without the slash"
+          },
+          {
+            "/": "/go/",
+            "comment": "A trip link: the point is the fragment, #lat,lng"
+          }
+        ]
+      }
+    ]
+  }
+}

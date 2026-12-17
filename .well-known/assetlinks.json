@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sekka.transport",
+      "sha256_cert_fingerprints": [
+        "51:5A:26:F7:FB:C0:91:55:11:7B:32:1B:BD:BF:3D:93:AA:B7:CC:38:5A:B3:99:B3:78:14:8C:F7:25:33:0F:A1"
+      ]
+    }
+  }
+]
